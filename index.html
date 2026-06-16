@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz de Matemáticas</title>
+  <meta name="description" content="Practica multiplicaciones y divisiones con trucos y retroalimentación instantánea." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <!-- Cabecera hero -->
+    <header class="hero">
+      <span class="hero-icon">🧮</span>
+      <h1 class="hero-title">Quiz de Matemáticas</h1>
+      <p class="hero-sub">Tablas de multiplicar y divisiones</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="app">
+
+      <div class="header">
+        <button class="mode-btn active" onclick="setMode('mult')" id="btn-mult">✕ Multiplicación</button>
+        <button class="mode-btn" onclick="setMode('div')" id="btn-div">÷ División</button>
+      </div>
+
+      <div id="table-selector">
+        <div class="section-title">Elige una tabla</div>
+        <div class="table-grid" id="table-grid"></div>
+      </div>
+
+      <div id="preview-area" style="display:none"></div>
+      <div id="quiz-area" style="display:none"></div>
+      <div id="results-area" style="display:none"></div>
+
+    </main>
+
+    <footer class="page-footer">
+      Aprende jugando 🎓
+    </footer>
+
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
